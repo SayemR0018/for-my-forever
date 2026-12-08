@@ -8,6 +8,3 @@
 
 ---
 
-**Open it:** https://sayemr0018.github.io/for-my-forever/
-
-<sub>made with 💙 and a lot of nervous energy</sub>
